@@ -23,7 +23,7 @@ git submodule update --init --depth 1
 # mpv 0.41+ requires libplacebo (vo_gpu removed, gpu-next/pl_opengl only).
 # We only need the OpenGL backend for media_kit's render API, so disable
 # vulkan and both SPIRV compilers (glslang/shaderc are vulkan-only codegen);
-# this keeps libplacebo a pure-C library with zero extra dependencies.
+# enable built-in DoVi reshaping (pure C/GLSL, no external libdovi needed).
 meson setup $build --cross-file "$prefix_dir"/crossfile.txt \
 	-Dvulkan=disabled \
 	-Dvk-proc-addr=disabled \
@@ -33,7 +33,7 @@ meson setup $build --cross-file "$prefix_dir"/crossfile.txt \
 	-Dshaderc=disabled \
 	-Dd3d11=disabled \
 	-Dlcms=disabled \
-	-Ddovi=disabled \
+	-Ddovi=enabled \
 	-Dlibdovi=disabled \
 	-Dunwind=disabled \
 	-Dxxhash=disabled \
