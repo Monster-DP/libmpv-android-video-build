@@ -56,7 +56,7 @@ jobs:
         with:
           draft: true
           prerelease: false
-          tag_name: "v1.4.0-mpv041-dovi-hw"
+          tag_name: "v1.5.0-mpv041-dovi-hw-af"
           files: |
             buildscripts/*.zip
             buildscripts/artifacts/**
