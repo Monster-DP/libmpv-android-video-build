@@ -220,6 +220,10 @@ cpuflags=
 	\
 	--enable-filter=overlay \
 	--enable-filter=equalizer \
+	--enable-filter=dynaudnorm \
+	--enable-filter=loudnorm \
+	--enable-filter=acompressor \
+	--enable-filter=alimiter \
 	\
 	--enable-protocol=async \
 	--enable-protocol=cache \
